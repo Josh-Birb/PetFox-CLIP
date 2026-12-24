@@ -1,0 +1,51 @@
+.__________________________________.
+|---Explain The Bug to Debug Fox---|
+|+ .  ` +   * +   `  + *  + `႔  * `|
+|*   ႔ * + Hmm ႔ ႔  *   ` * /.\` + |
+|  */.\`   *  ᠸO~O >  ` * `/,` \  `|
+|` /` *\ ` ` 0 |、˜〵 * + /__ *_\` |
+| * |`|  *bug \じしˍ,)⁐̤ᐷ   *|_| * `|
+|""""""""""""""""""""""""""""""""""|
+| Rubber Duck Debugging is a robust|
+| method where the programmer      |
+| explains the code line by line,  |
+| in detail, to a rubber duck.     |
+|                                  |
+| Eventually the programmer will   |
+| realise that what they are       |
+| telling the duck is wrong,       |
+| revealing the bug.               |
+|                                  |
+| This may sound silly, but it     |
+| does work, now ever better with: |
+|                                  |
+| The Fox Fault Finder (Debug Fox) |
+| works in the same way, except it |
+| 'guarantees' the programmer:     |
+| + 100% effectiveness*            |
+| + 100% of the time**             |
+| That's 300% more betterer than   |
+| Rubber Duck Debugging***         |
+|                                  |
+| Now explain your bugs and errors |
+| to Debug Fox line-by-line,       |
+| in depth. Take time to consider  |
+| what you are actually saying,    |
+| so that you can catch yourself   |
+| saying something that            |
+| doesn't quite add-up.            |
+| Squash those bugs today with:    |
+|                                  |
+|                                  |
+|      The Fox Fault Finder!       |
+|                                  |
+|                                  |
+|   *In perfect conditions.        |
+|  **sometimes. maybe...           |
+| ***According to proprietary      |
+|    closed-source data from the   |
+|    worlds leading fox debugging  |
+|    research facilities.          |
+|    (Just trust us)               |
+|__________________________________|
+`                                  `

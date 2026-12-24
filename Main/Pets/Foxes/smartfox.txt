@@ -1,0 +1,48 @@
+.____________________________________.
+|* Hi, I'm Smartfox, and I wanna' + `|
+|  tell you about my family!  `  . ` | 
+| .________________________________. |      
+|+|In your CLI, type:              | |
+| |                                |`|
+|,|-hellofox: to say hi!           | |
+| |-listfox: for smartfox (me!)    |+|
+|+|-helpmefox: for therapyfox*     | |
+| |-onofox: for debugfox**         |*|
+|`|-petfox: to pet the fox         | |
+| |-(More Coming Soon!)            |.|
+|*|                                | |
+| | You can also call a fox by     |,|
+|+| its name (e.g. debugfox)       | |
+| | *Also hears: WTF or WTFox      |*|
+|`| **Also hears: BUG              |,|
+|.`""""""""""""""""""""""""""""""""` |
+|  ` .  *  +  `  ,  *   + ` .  `  `  |
+| + .  ` +   * +   `  + *  + `႔  * ` |
+| *   ႔ *Enjoy` ႔ ႔  *   ` * /.\` +  |
+|   */.\` CLI  ᠸO^O >  ` * `/,` \  ` |
+| ` /` *\+Pet+` |、˜〵 * + /__ *_\`  |
+|  * |`|  Fox!  じしˍ,)⁐̤ᐷ   *|_| * ` |
+|""""""""""""""""""""""""""""""""""""|
+| The PetFox-CLIP (CLI-Pet) Project: |
+|   By Josh-Birb (GitHub Username)   |
+|                                    | 
+|   Thank you to u/EdGavit for the   |
+| base wolfdog ASCII art, originally |
+|  posted on reddits r/EmoticonHub:  |
+|                                    |
+|	      ႔ ႔                    |
+|	     ᠸ^ ^ ⸝⸝                 |
+|	      |、˜〵                 |
+|	      じしˍ,)⁐̤ᐷ              |
+|                                    |
+|    This art was tranformed into    |
+|  the fox art used in this project  |
+|                                    |
+|  This Project is 100% Human Made   |
+| No AI was used in/for PetFox-CLIP  |
+|                                    |
+|  Enjoy the foxes, trees, stars,    |
+|  and snow. Goodluck and may all    |
+|  your bugs and errors disapear!    |  
+|____________________________________|
+`^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^`

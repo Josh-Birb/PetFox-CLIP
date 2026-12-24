@@ -1,0 +1,18 @@
+.__________________________________.
+|---Explain The Bug to Debug Fox---|
+|+ .  ` +   * +   `  + *  + `႔  * `|
+|*   ႔ * + Hmm ႔ ႔  *   ` * /.\` + |
+|  */.\`   *  ᠸO~O >  ` * `/,` \  `|
+|` /` *\ ` ` 0 |、˜〵 * + /__ *_\` |
+| * |`|  *bug \じしˍ,)⁐̤ᐷ   *|_| * `|
+|""""""""""""""""""""""""""""""""""|
+|  A new and improved version of   |
+|   Rubber-Ducky-Debugging with:   |
+|                                  |
+|      The Fox Fault Finder!       |
+|         (aka Debug Fox)          |
+|	                           |
+|  Learn more with: debugfox-info  |
+|__________________________________|
+`                                  `
+
