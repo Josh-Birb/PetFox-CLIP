@@ -17,7 +17,7 @@ Note: DefaultAliasList can be either .bash or .sh (Change as appropriate for you
 2. Clone the PetFox-CLIP files into your ``` /opt ``` directory with ``` cd /opt && sudo git clone https://github.com/Josh-Birb/PetFox-CLIP.git && cd -```
 3. Enable auto-setup with ```echo "source /opt/PetFox-CLIP/Main/AliasLists/DefaultAliasList.bash" >> ~/.bashrc ``` [NOTE: setup.bash can be replaced with ``` DefaultAliasList.sh ``` if you use a shell terminal]
 
-
+Note: to install on other systems without /opt directory, you'll have to manually change the directories in the commands AND the DefaultAliusList file
 
 
 ## To Uninstall: 
