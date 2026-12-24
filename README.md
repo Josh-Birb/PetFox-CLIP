@@ -4,13 +4,22 @@ It simply **CLIP**s on to your CLI with an install script, and you can unclip it
 
 ## How PetFox-CLIP Works:
 
+Note: See pages in Main > Pets > Foxes
+
+<br/>
+
 ## To Install:
 ### Install Script is coming soon!
+
+<br/>
 
 ### All-In-One Install Command (Only tested on Ubuntu 24.04 -> Bash Terminal): 
 ``` cd /opt && sudo git clone https://github.com/Josh-Birb/PetFox-CLIP.git && echo "source /opt/PetFox-CLIP/Main/AliasLists/DefaultAliasList.bash" >> ~/.bashrc && cd - && echo "PetFox-CLIP Install Finished" ```
 
 Note: DefaultAliasList can be either .bash or .sh (Change as appropriate for your system)
+Note: You'll need to open a new terminal for the first splash-screen to show
+
+<br/>
 
 ### Alternatively: Step-by-Step Manual Install For Linux (Only tested on Ubuntu 24.04 -> Bash Terminal):
 1. Open your terminal
@@ -27,3 +36,4 @@ Delete the files you imported during installation
 
 ## Upcoming Features:
 1. Custom Install Directories (It'll be set as a variable)
+2. Install script
